@@ -1,0 +1,66 @@
+{
+  "name": "Day1 Email Send Workflow",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -16,
+        16
+      ],
+      "id": "76320c23-9dc5-4bb5-81a8-2315d927d712",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "sendTo": "lalikrish2006@gmail.com",
+        "subject": "Introduction from Lalith",
+        "emailType": "text",
+        "message": "=Hello,\nI hope you're having a great day!\nMy name is Lalith, and I wanted to reach out directly to share a quick update with you. I've put together the key details for your review, and I would love to hear your thoughts.\nPlease feel free to reply if you have any questions or need more information.\nWarm regards,\nLalith",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        208,
+        16
+      ],
+      "id": "00f02f0a-b18a-4a24-815e-3a30dd04222c",
+      "name": "Send a message",
+      "webhookId": "a199b2d2-8236-42c5-b3b9-e1ddf5aacd85",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "g1jlTA7iAUoODIme",
+          "name": "Gmail account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "d2ee79b8-3dfb-433a-948b-f03241f4f5aa",
+  "meta": {
+    "instanceId": "0f9337492051bdff649b5b3dadb5b98a32369fd49f90cefdf382d5b95b6eb9a5"
+  },
+  "nodeGroups": [],
+  "id": "rGgiQhh9BTqdAsNL",
+  "tags": []
+}
